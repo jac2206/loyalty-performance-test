@@ -1,0 +1,14 @@
+{
+  "name": "loyalty-performance-test",
+  "version": "1.0.0",
+  "scripts": {
+    "smoke:login": "k6 run scenarios/users/login/login.smoke.js",
+    "smoke:balance": "k6 run scenarios/accounts/balance/balance.smoke.js",
+    "load:balance": "k6 run scenarios/accounts/balance/balance.load.js",
+    "stress:balance": "k6 run scenarios/accounts/balance/balance.stress.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
