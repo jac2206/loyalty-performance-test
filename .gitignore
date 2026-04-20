@@ -58,3 +58,8 @@ Thumbs.db
 # Express specific
 # =========================
 public/uploads/
+
+# =========================
+# Reports
+# =========================
+reports/

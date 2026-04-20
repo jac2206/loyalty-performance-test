@@ -5,6 +5,7 @@
     "smoke:login": "k6 run scenarios/users/login/login.smoke.js",
     "smoke:balance": "k6 run scenarios/accounts/balance/balance.smoke.js",
     "load:balance": "k6 run scenarios/accounts/balance/balance.load.js",
+    "load:balance:report": "k6 run scenarios/accounts/balance/balance.load.js --out json=reports/balance.json --out csv=reports/balance.csv",
     "stress:balance": "k6 run scenarios/accounts/balance/balance.stress.js"
   },
   "keywords": [],
