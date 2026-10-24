@@ -1,11 +1,13 @@
-import { check } from 'k6';
-import { baseConfig } from '../../../config/base.config.js';
+import { check, sleep } from 'k6';
+import { basethresholds } from '../../../config/base.config.js';
 import { users } from '../../../data/users.js';
 import { login } from '../../../services/auth.service.js';
 import { getBalance } from '../../../services/account.service.js';
 
 export const options = {
-  ...baseConfig,
+    thresholds: {
+    ...basethresholds,
+  },
 
   stages: [
     { duration: '20s', target: 20 },
@@ -29,4 +31,6 @@ export default function () {
   check(res, {
     'balance ok': (r) => r.status === 200,
   });
+
+  sleep(1);
 }
